@@ -213,6 +213,7 @@ func TestYubiKeyECDSASharedKey(t *testing.T) {
 func TestYubiKeyX25519ECDH(t *testing.T) {
 	yk, close := newTestYubiKey(t)
 	defer close()
+	testRequiresVersion(t, yk, version57)
 
 	slot := SlotAuthentication
 
